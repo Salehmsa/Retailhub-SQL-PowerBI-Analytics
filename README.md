@@ -6,7 +6,7 @@
 
 **[English](#english) · [العربية](#arabic)**
 
-📊 [Interactive dashboard · اللوحة التفاعلية (`docs/index.html`)](docs/index.html)
+📊 **[Live interactive dashboard · اللوحة التفاعلية](https://salehmsa.github.io/Retailhub-SQL-PowerBI-Analytics/)** — EN/AR · Light/Dark
 
 </div>
 
