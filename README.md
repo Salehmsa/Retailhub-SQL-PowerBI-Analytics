@@ -13,7 +13,7 @@
 ---
 
 <a id="english"></a>
-## 🇬🇧 English
+## English
 
 ### 1. Business problem
 A retailer in Saudi Arabia (Riyadh, Jeddah, Dammam, Khobar, Madinah) needs one trustworthy view of sales, profit, products and customers. The raw CSV exports contain errors that distort the numbers: a single 999-unit quantity inflated revenue from **$19.12M to $22.99M**, created a fake June spike, and changed the top product, city and segment.
