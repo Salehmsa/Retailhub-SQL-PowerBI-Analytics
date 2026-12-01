@@ -1,0 +1,38 @@
+table DimProduct
+	lineageTag: ed4bf9a5-df59-4ab2-aace-bfe3f51a82b2
+
+	column ProductID
+		dataType: string
+		lineageTag: 135403c9-c1b0-4cb3-9d7e-d57b1a81c93b
+		summarizeBy: none
+		sourceColumn: ProductID
+
+		annotation SummarizationSetBy = Automatic
+
+	column ProductName
+		dataType: string
+		lineageTag: ed655876-291d-462d-8e5d-1164fe7f79c0
+		summarizeBy: none
+		sourceColumn: ProductName
+
+		annotation SummarizationSetBy = Automatic
+
+	column Category
+		dataType: string
+		lineageTag: 60f5f5bc-d797-444a-8ef5-7c39a554e675
+		summarizeBy: none
+		sourceColumn: Category
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimProduct = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database("DESKTOP-56PKSL9", "RetailHub"),
+				    dbo_DimProduct = Source{[Schema="dbo",Item="DimProduct"]}[Data]
+				in
+				    dbo_DimProduct
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,203 @@
+﻿CustomerID,CustomerName,City,Segment
+C0001,Customer_1,Khobar,Consumer
+C0002,Customer_2,Dammam,Consumer
+C0003,Customer_3,Madinah,Home Office
+C0004,Customer_4,Jeddah,Home Office
+C0005,Customer_5,Dammam,Home Office
+C0006,,Madinah,Home Office
+C0007,Customer_7,Madinah,Corporate
+C0008,Customer_8,Khobar,Corporate
+C0009,Customer_9,Jeddah,Consumer
+C0010,Customer_10,Riyadh,Corporate
+C0011,Customer_11,Ryadh,Consumer
+C0012,Customer_12,Riyadh,Home Office
+C0013,Customer_13,Dammam,Home Office
+C0014,Customer_14,Jeddah,Home Office
+C0015,Customer_15,Dammam,Home Office
+C0016,Customer_16,Khobar,Consumer
+C0017,Customer_17,Dammam,Consumer
+C0018,Customer_18,Dammam,Home Office
+C0019,Customer_19,Madinah,Consumer
+C0020,Customer_20,Jeddah,Consumer
+C0021,Customer_21,Khobar,Corporate
+C0022,Customer_22,Jeddah,Corporate
+C0023,Customer_23,Riyadh,Corporate
+C0024,Customer_24,Madinah,Corporate
+C0025,Customer_25,Khobar,Home Office
+C0026,Customer_26,Khobar,Home Office
+C0027,Customer_27,Khobar,Consumer
+C0028,Customer_28,Dammam,Corporate
+C0029,Customer_29,Riyadh,Corporate
+C0030,Customer_30,Khobar,Corporate
+C0031,Customer_31,Jeddah,Corporate
+C0032,Customer_32,Madinah,Home Office
+C0033,Customer_33,Jeddah,Corporate
+C0034,Customer_34,Khobar,Corporate
+C0035,Customer_35,Jeddah,Corporate
+C0036,Customer_36,Khobar,Corporate
+C0037,Customer_37,Khobar,Consumer
+C0038,Customer_38,Madinah,Consumer
+C0039,Customer_39,Jeddah,Home Office
+C0040,Customer_40,Madinah,Corporate
+C0041,Customer_41,Riyadh,Consumer
+C0042,Customer_42,Riyadh,Consumer
+C0043,Customer_43,Madinah,Consumer
+C0044,Customer_44,Riyadh,Home Office
+C0045,Customer_45,Riyadh,Consumer
+C0046,Customer_46,Khobar,Home Office
+C0047,Customer_47,Dammam,Home Office
+C0048,Customer_48,Riyadh,Home Office
+C0049,Customer_49,Dammam,Consumer
+C0050,Customer_50,Dammam,Consumer
+C0051,Customer_51,Jeddah,Home Office
+C0052,Customer_52,Jeddah,Consumer
+C0053,Customer_53,Khobar,Home Office
+C0054,Customer_54,Riyadh,Corporate
+C0055,Customer_55,Riyadh,Home Office
+C0056,Customer_56,Madinah,Home Office
+C0057,Customer_57,Khobar,Corporate
+C0058,Customer_58,Dammam,Home Office
+C0059,Customer_59,Riyadh,Home Office
+C0060,Customer_60,Madinah,Home Office
+C0061,Customer_61,Dammam,Consumer
+C0062,Customer_62,Madinah,Corporate
+C0063,Customer_63,Dammam,Consumer
+C0064,Customer_64,Jeddah,Corporate
+C0065,Customer_65,Khobar,Consumer
+C0066,Customer_66,Dammam,Home Office
+C0067,Customer_67,Riyadh,Consumer
+C0068,Customer_68,Khobar,Corporate
+C0069,Customer_69,Madinah,Home Office
+C0070,Customer_70,Madinah,Home Office
+C0071,Customer_71,Dammam,Consumer
+C0072,Customer_72,Khobar,Consumer
+C0073,Customer_73,Dammam,Home Office
+C0074,Customer_74,Khobar,Corporate
+C0075,Customer_75,Jeddah,Consumer
+C0076,Customer_76,Riyadh,Consumer
+C0077,Customer_77,Khobar,Corporate
+C0078,Customer_78,Dammam,Corporate
+C0079,Customer_79,Khobar,Consumer
+C0080,Customer_80,Riyadh,Consumer
+C0081,Customer_81,Riyadh,Home Office
+C0082,Customer_82,Riyadh,Consumer
+C0083,Customer_83,Riyadh,Home Office
+C0084,Customer_84,Dammam,Consumer
+C0085,Customer_85,Madinah,Consumer
+C0086,Customer_86,Dammam,Corporate
+C0087,Customer_87,Khobar,Home Office
+C0088,Customer_88,Dammam,Corporate
+C0089,Customer_89,Riyadh,Consumer
+C0090,Customer_90,Riyadh,Corporate
+C0091,Customer_91,Khobar,Corporate
+C0092,Customer_92,Jeddah,Home Office
+C0093,Customer_93,Riyadh,Consumer
+C0094,Customer_94,Riyadh,Consumer
+C0095,Customer_95,Dammam,Consumer
+C0096,Customer_96,Jeddah,Corporate
+C0097,Customer_97,Khobar,Corporate
+C0098,Customer_98,Madinah,Consumer
+C0099,Customer_99,Riyadh,Home Office
+C0100,Customer_100,Jeddah,Consumer
+C0101,Customer_101,Khobar,Corporate
+C0102,Customer_102,Khobar,Home Office
+C0103,Customer_103,Dammam,Home Office
+C0104,Customer_104,Riyadh,Home Office
+C0105,Customer_105,Madinah,Corporate
+C0106,Customer_106,Dammam,Home Office
+C0107,Customer_107,Riyadh,Consumer
+C0108,Customer_108,Khobar,Home Office
+C0109,Customer_109,Madinah,Home Office
+C0110,Customer_110,Khobar,Home Office
+C0111,Customer_111,Khobar,Home Office
+C0112,Customer_112,Jeddah,Home Office
+C0113,Customer_113,Dammam,Home Office
+C0114,Customer_114,Khobar,Consumer
+C0115,Customer_115,Riyadh,Home Office
+C0116,Customer_116,Jeddah,Consumer
+C0117,Customer_117,Dammam,Consumer
+C0118,Customer_118,Riyadh,Corporate
+C0119,Customer_119,Jeddah,Home Office
+C0120,Customer_120,Khobar,Corporate
+C0121,Customer_121,Riyadh,Consumer
+C0122,Customer_122,Jeddah,Consumer
+C0123,Customer_123,Khobar,Consumer
+C0124,Customer_124,Madinah,Home Office
+C0125,Customer_125,Riyadh,Consumer
+C0126,Customer_126,Dammam,Home Office
+C0127,Customer_127,Dammam,Corporate
+C0128,Customer_128,Riyadh,Home Office
+C0129,Customer_129,Riyadh,Corporate
+C0130,Customer_130,Khobar,Corporate
+C0131,Customer_131,Dammam,Corporate
+C0132,Customer_132,Riyadh,Home Office
+C0133,Customer_133,Riyadh,Consumer
+C0134,Customer_134,Jeddah,Corporate
+C0135,Customer_135,Jeddah,Corporate
+C0136,Customer_136,Dammam,Consumer
+C0137,Customer_137,Riyadh,Consumer
+C0138,Customer_138,Khobar,Consumer
+C0139,Customer_139,Madinah,Home Office
+C0140,Customer_140,Dammam,Consumer
+C0141,Customer_141,Riyadh,Home Office
+C0142,Customer_142,Dammam,Corporate
+C0143,Customer_143,Madinah,Home Office
+C0144,Customer_144,Dammam,Home Office
+C0145,Customer_145,Jeddah,Consumer
+C0146,Customer_146,Riyadh,Home Office
+C0147,Customer_147,Riyadh,Consumer
+C0148,Customer_148,Khobar,Consumer
+C0149,Customer_149,Dammam,Home Office
+C0150,Customer_150,Riyadh,Consumer
+C0151,Customer_151,Khobar,Corporate
+C0152,Customer_152,Madinah,Corporate
+C0153,Customer_153,Madinah,Corporate
+C0154,Customer_154,Dammam,Consumer
+C0155,Customer_155,Madinah,Consumer
+C0156,Customer_156,Riyadh,Corporate
+C0157,Customer_157,Madinah,Home Office
+C0158,Customer_158,Dammam,Consumer
+C0159,Customer_159,Khobar,Home Office
+C0160,Customer_160,Madinah,Consumer
+C0161,Customer_161,Riyadh,Home Office
+C0162,Customer_162,Jeddah,Consumer
+C0163,Customer_163,Jeddah,Home Office
+C0164,Customer_164,Jeddah,Home Office
+C0165,Customer_165,Jeddah,Home Office
+C0166,Customer_166,Jeddah,Home Office
+C0167,Customer_167,Dammam,Corporate
+C0168,Customer_168,Jeddah,Corporate
+C0169,Customer_169,Riyadh,Consumer
+C0170,Customer_170,Riyadh,Home Office
+C0171,Customer_171,Madinah,Corporate
+C0172,Customer_172,Jeddah,Home Office
+C0173,Customer_173,Jeddah,Consumer
+C0174,Customer_174,Madinah,Corporate
+C0175,Customer_175,Riyadh,Consumer
+C0176,Customer_176,Khobar,Consumer
+C0177,Customer_177,Khobar,Home Office
+C0178,Customer_178,Khobar,Corporate
+C0179,Customer_179,Jeddah,Home Office
+C0180,Customer_180,Dammam,Consumer
+C0181,Customer_181,Jeddah,Home Office
+C0182,Customer_182,Madinah,Corporate
+C0183,Customer_183,Jeddah,Corporate
+C0184,Customer_184,Riyadh,Corporate
+C0185,Customer_185,Dammam,Consumer
+C0186,Customer_186,Riyadh,Consumer
+C0187,Customer_187,Khobar,Consumer
+C0188,Customer_188,Khobar,Corporate
+C0189,Customer_189,Madinah,Corporate
+C0190,Customer_190,Dammam,Home Office
+C0191,Customer_191,Khobar,Consumer
+C0192,Customer_192,Jeddah,Corporate
+C0193,Customer_193,Dammam,Consumer
+C0194,Customer_194,Dammam,Corporate
+C0195,Customer_195,Jeddah,Consumer
+C0196,Customer_196,Jeddah,Consumer
+C0197,Customer_197,Riyadh,Consumer
+C0198,Customer_198,Riyadh,Corporate
+C0199,Customer_199,Jeddah,Consumer
+C0200,Customer_200,Jeddah,Corporate
+C0001,Customer_1,Khobar,Consumer
+C0002,Customer_2,Dammam,Consumer

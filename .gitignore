@@ -1,0 +1,13 @@
+# Power BI local files
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# Office temp files
+~$*
+
+# Working folders (not part of the project)
+_to_delete/
+_backup_*/
+
+# Private working notes
+docs/RetailHub_project_brief.docx

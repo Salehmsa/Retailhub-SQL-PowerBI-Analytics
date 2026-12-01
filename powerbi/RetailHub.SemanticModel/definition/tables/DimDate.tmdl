@@ -1,0 +1,66 @@
+table DimDate
+	lineageTag: 4920263f-a098-4016-89a0-9c1c983f9821
+	dataCategory: Time
+
+	column Date
+		isKey
+		formatString: Short Date
+		lineageTag: 88060e22-423d-401f-afc5-6a1a88ecf0f3
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+		annotation SummarizationSetBy = Automatic
+
+	column YearNumber =
+			
+			YEAR(DimDate[Date])
+		formatString: 0
+		lineageTag: 24646934-e1e3-4a71-9c1d-473fd77295cd
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column MonthNumber =
+			
+			MONTH(DimDate[Date])
+		formatString: 0
+		lineageTag: 9ce6624d-d31d-4e6b-81d4-e6c67bbff722
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column MonthName =
+			
+			FORMAT(
+			    DimDate[Date],
+			    "MMMM"
+			)
+		lineageTag: 35157482-af31-4f1f-86b1-13f512c4847c
+		summarizeBy: none
+		sortByColumn: MonthNumber
+
+		annotation SummarizationSetBy = Automatic
+
+	column QuarterNumber = ```
+			"Q"&  
+			QUARTER(
+			    DimDate[Date]
+			)
+			```
+		lineageTag: 53f6dc49-5dba-4aef-84a5-655ea8f9a219
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimDate = calculated
+		mode: import
+		source =
+				
+				CALENDAR(
+				    MIN(FactSales[OrderDate]),
+				    MAX(FactSales[OrderDate])
+				)
+
+	annotation PBI_Id = 493046611a704581b471654a233e1ba5
+

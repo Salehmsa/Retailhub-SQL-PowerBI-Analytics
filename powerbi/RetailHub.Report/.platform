@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "RetailHub"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "70a043b5-dd52-47dc-a9f2-914d38b256a3"
+  }
+}

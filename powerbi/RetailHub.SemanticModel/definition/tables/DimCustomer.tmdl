@@ -1,0 +1,86 @@
+table DimCustomer
+	lineageTag: 64ae9220-bcc4-4cfb-9c0b-72b2650cf42c
+
+	column CustomerID
+		dataType: string
+		lineageTag: da18f4ff-4c2b-4497-b5ea-f1cc6515969c
+		summarizeBy: none
+		sourceColumn: CustomerID
+
+		annotation SummarizationSetBy = Automatic
+
+	column CustomerName
+		dataType: string
+		lineageTag: f3c44c4a-20ac-45f8-a0f8-8137c9e3da53
+		summarizeBy: none
+		sourceColumn: CustomerName
+
+		annotation SummarizationSetBy = Automatic
+
+	column City
+		dataType: string
+		lineageTag: f74d9f5f-bcb2-4ad4-9470-3510d39dad50
+		summarizeBy: none
+		sourceColumn: City
+
+		annotation SummarizationSetBy = Automatic
+
+	column Segment
+		dataType: string
+		lineageTag: 71f96b84-b80b-490d-8fa7-818d1fb232a2
+		summarizeBy: none
+		sourceColumn: Segment
+
+		annotation SummarizationSetBy = Automatic
+
+	column Country = "Saudi Arabia"
+		lineageTag: e3c3b425-a5a5-4d27-b775-fb275185c88b
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column Latitude =
+			SWITCH(
+			    TRIM(DimCustomer[City]),
+			    "Riyadh", 24.7136,
+			    "Ryadh", 24.7136,
+			    "Jeddah", 21.4858,
+			    "Dammam", 26.4207,
+			    "Khobar", 26.2172,
+			    "Madinah", 24.5247,
+			    BLANK()
+			)
+		lineageTag: a1b2c3d4-0001-4e5f-8a9b-0c1d2e3f4a5b
+		dataCategory: Latitude
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column Longitude =
+			SWITCH(
+			    TRIM(DimCustomer[City]),
+			    "Riyadh", 46.6753,
+			    "Ryadh", 46.6753,
+			    "Jeddah", 39.1925,
+			    "Dammam", 50.0888,
+			    "Khobar", 50.1971,
+			    "Madinah", 39.5692,
+			    BLANK()
+			)
+		lineageTag: a1b2c3d4-0002-4e5f-8a9b-0c1d2e3f4a5b
+		dataCategory: Longitude
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DimCustomer = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database("DESKTOP-56PKSL9", "RetailHub"),
+				    dbo_DimCustomer = Source{[Schema="dbo",Item="DimCustomer"]}[Data]
+				in
+				    dbo_DimCustomer
+
+	annotation PBI_ResultType = Table
+

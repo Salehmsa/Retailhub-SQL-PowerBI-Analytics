@@ -1,0 +1,12 @@
+relationship AutoDetected_398370c8-0a2c-4806-9eb5-72aabd451ca8
+	fromColumn: FactSales.CustomerID
+	toColumn: DimCustomer.CustomerID
+
+relationship AutoDetected_0fd139b3-c2d8-4aa0-a995-ba3b379de48f
+	fromColumn: FactSales.ProductID
+	toColumn: DimProduct.ProductID
+
+relationship b5ec11bb-be71-06fc-196e-1601928b32a4
+	fromColumn: FactSales.OrderDate
+	toColumn: DimDate.Date
+

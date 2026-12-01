@@ -1,0 +1,191 @@
+table _Measures
+	lineageTag: fb335992-7ae5-4bcb-a706-469514b03500
+
+	measure 'Total Revenue' =
+			
+			SUM(FactSales[Revenue])
+		formatString: \$#,0;(\$#,0);\$#,0
+		lineageTag: ad427340-844a-4654-bb79-59fbbc231480
+
+	measure 'Total Profit' =
+			
+			SUM(FactSales[Profit])
+		formatString: #,0
+		lineageTag: ae99e137-026e-468e-b121-84cbc6d9a421
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Total Cost' =
+			
+			SUM(FactSales[TotalCost])
+		formatString: #,0
+		lineageTag: 050d9a86-abda-4d39-8584-274e1f5f5211
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Total Orders' =
+			
+			DISTINCTCOUNT(
+			    FactSales[OrderID]
+			)
+		formatString: 0
+		lineageTag: 6bc9d553-1810-4014-8d33-39cfce92d396
+
+	measure 'Total Customers' =
+			
+			DISTINCTCOUNT(
+			    FactSales[CustomerID]
+			)
+		formatString: 0
+		lineageTag: 55749899-5a40-4a8a-8f68-0ec49c814fcc
+
+	measure AOV =
+			
+			DIVIDE(
+			    [Total Revenue],
+			    [Total Orders]
+			)
+		formatString: 0
+		lineageTag: 3459fa1b-0fe6-466c-ac9c-b881dc309a51
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Margin %' =
+			
+			DIVIDE(
+			    [Total Profit],
+			    [Total Revenue]
+			)
+		formatString: 0%;-0%;0%
+		lineageTag: 261d3f84-1d74-4ae0-865d-aa395ee95ee4
+
+	measure 'Revenue YTD' = ```
+			
+			TOTALYTD(
+			    [Total Revenue],
+			    DimDate[Date]
+			)
+			
+			```
+		formatString: #,0
+		lineageTag: 703a7d1b-115e-421b-9aa4-a9d4a923d6d9
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Previous Month Sales' =
+			
+			CALCULATE(
+			    [Total Revenue],
+			    PREVIOUSMONTH(
+			        DimDate[Date]
+			    )
+			)
+		lineageTag: e49643fb-174b-40ec-b5a8-2fd448d231ae
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Growth %' = ```
+			
+			DIVIDE(
+			    [Total Revenue]
+			    -
+			    [Previous Month Sales],
+			    [Previous Month Sales]
+			)
+			
+			```
+		formatString: #,0%;-#,0%;#,0%
+		lineageTag: 8647c711-259b-427c-b791-fa7b0cbc2e9d
+
+	measure Measure
+		lineageTag: 2f5883c9-a6b7-4348-8993-028487b27af0
+
+		annotation 43dbc3e8-3a1c-4b6f-9923-b49ff7d6691c = True
+
+	measure 'Margin Color' =
+			
+			SWITCH(
+			    TRUE(),
+			    [Margin %] < 0.20, "#FF0000",
+			    [Margin %] < 0.30, "#FFD700",
+			    "#00B050"
+			)
+		lineageTag: 6a8aaa70-e4ca-426d-a0ee-f8a090aedbf0
+
+	measure 'Total Products' =
+			
+			DISTINCTCOUNT(
+			DimProduct[ProductID]
+			)
+		formatString: 0
+		lineageTag: 73009581-a31d-4a94-8d83-d0532e7fcac8
+
+	measure 'Product Rank' = ```
+			
+			IF(
+			    ISINSCOPE(DimProduct[ProductName]),
+			    RANKX(
+			        ALLSELECTED(DimProduct[ProductName]),
+			        [Total Revenue],
+			        ,
+			        DESC,
+			        DENSE
+			    )
+			)
+			
+			```
+		formatString: 0
+		lineageTag: 19114196-2cdb-466e-8ec6-1bd7990f82c4
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Revenue Per Customer' =
+			
+			DIVIDE(
+			    [Total Revenue],
+			    [Total Customers]
+			)
+		formatString: #,0
+		lineageTag: 7ca047bc-9174-4444-bdd7-a6fa1c1ed4b9
+
+		annotation PBI_FormatHint = {"isDecimal":true}
+
+	measure 'Revenue %' =
+			
+			DIVIDE(
+			    [Total Revenue],
+			    CALCULATE(
+			        [Total Revenue],
+			        ALL(DimCustomer[City])
+			    )
+			)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 37c30816-2539-47ac-beeb-d8c66979c93d
+
+	measure 'Cumulative Revenue %' =
+			
+			VAR CurrentRevenue = [Total Revenue]
+			VAR AllProducts = ALLSELECTED(DimProduct[ProductName])
+			RETURN
+			    DIVIDE(
+			        SUMX(
+			            FILTER(AllProducts, [Total Revenue] >= CurrentRevenue),
+			            [Total Revenue]
+			        ),
+			        SUMX(AllProducts, [Total Revenue])
+			    )
+		formatString: 0%;-0%;0%
+		lineageTag: c3d5e7f9-1a2b-4c3d-8e4f-5a6b7c8d9e0f
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}}),
+				    #"Removed Columns" = Table.RemoveColumns(#"Changed Type",{"Column1"})
+				in
+				    #"Removed Columns"
+
+	annotation PBI_ResultType = Table
+

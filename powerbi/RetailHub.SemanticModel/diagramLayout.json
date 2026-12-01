@@ -1,0 +1,86 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 345,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 596.38305001469359,
+            "y": 0
+          },
+          "nodeIndex": "DimCustomer",
+          "nodeLineageTag": "64ae9220-bcc4-4cfb-9c0b-72b2650cf42c",
+          "size": {
+            "height": 145,
+            "width": 159
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 21.140412819754246
+          },
+          "nodeIndex": "DimProduct",
+          "nodeLineageTag": "ed4bf9a5-df59-4ab2-aace-bfe3f51a82b2",
+          "size": {
+            "height": 145,
+            "width": 158
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 334.20156119318517,
+            "y": 0
+          },
+          "nodeIndex": "FactSales",
+          "nodeLineageTag": "085c5222-648d-4111-bf40-d476d9188ebf",
+          "size": {
+            "height": 300,
+            "width": 147
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 859.38305001469359,
+            "y": 258.5
+          },
+          "nodeIndex": "_Measures",
+          "nodeLineageTag": "fb335992-7ae5-4bcb-a706-469514b03500",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 577.38305001469359,
+            "y": 230.5
+          },
+          "nodeIndex": "DimDate",
+          "size": {
+            "height": 200,
+            "width": 191
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}
