@@ -3,12 +3,10 @@
 <img src="assets/logo.png" width="90" alt="RetailHub logo">
 
 # RetailHub — SQL Server + Power BI Analytics
-# تحليلات RetailHub — SQL Server + Power BI
 
 **[English](#english) · [العربية](#arabic)**
 
-🔗 **Live interactive dashboard (EN/AR, light/dark):** `docs/index.html` — enable GitHub Pages → *Settings → Pages → Branch `main` / folder `/docs`*
-🔗 **لوحة تفاعلية (عربي/إنجليزي، فاتح/داكن):** `docs/index.html` — فعّل GitHub Pages من *Settings → Pages → الفرع `main` / المجلد `/docs`*
+📊 [Interactive dashboard · اللوحة التفاعلية (`docs/index.html`)](docs/index.html)
 
 </div>
 
